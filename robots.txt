@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baggottsbots.github.io/weddingsondaufuskie/sitemap.xml
+Sitemap: https://weddingsondaufuskie.com/sitemap.xml
