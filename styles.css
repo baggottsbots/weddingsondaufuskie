@@ -212,6 +212,18 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
 .big-tel:hover{color:var(--gold-lt)}
 .inquire .btn-row{justify-content:center}
 .inquire small{display:block;margin-top:26px;font-size:.9rem;color:rgba(255,255,255,.66)}
+.inq-grid{display:grid;grid-template-columns:1fr minmax(0,560px);gap:clamp(36px,6vw,90px);align-items:center;text-align:left}
+.inquire .inq-copy h2{margin-inline:0}
+.inquire .inq-copy .lede{margin:24px 0 0}
+.inq-or{margin:34px 0 0;font-size:.74rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-lt)}
+.inquire .inq-copy .big-tel{margin-top:12px}
+.form-card{background:var(--paper);color:var(--ink);border-radius:8px;padding:clamp(26px,3.4vw,42px);box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative}
+.form-card::before{content:"";position:absolute;inset:10px;border:1px solid var(--line);border-radius:4px;pointer-events:none}
+.form-kicker{display:block;font-size:.7rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:10px}
+.inquire .form-card h3{color:var(--navy);font-size:clamp(1.8rem,3vw,2.4rem)}
+.inquire .form-card h3 em{color:var(--gold)}
+.form-note{margin:8px 0 18px;font-size:.95rem;color:var(--ink-soft)}
+@media(max-width:900px){.inq-grid{grid-template-columns:1fr;text-align:center}.inquire .inq-copy h2,.inquire .inq-copy .lede{margin-inline:auto}.form-card{text-align:left}}
 
 /* sister sites + family footer */
 .sis{background:var(--sand);border-top:1px solid var(--line);padding-block:clamp(56px,8vw,104px)}
