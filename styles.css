@@ -237,13 +237,13 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
 .sis-grid b{font-family:var(--display);font-weight:600;color:var(--navy);font-size:1.22rem;line-height:1.1}
 .sis-grid span{font-size:.9rem;color:var(--ink-soft);margin-top:3px}
 .sis-grid em{font-style:normal;font-size:.76rem;font-weight:600;color:var(--gold-ink);margin-top:8px;letter-spacing:.04em}
-.sis a[href*="olddaufuskiecrabco"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/b360fefff6f281a7.png)}
-.sis a[href*="bloodypointlighthouse"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/538c09a45b9cb06c.png)}
-.sis a[href*="daufuskiefreeportmarina"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/d99857cfc3f18f07.png)}
-.sis a[href*="generalstoredaufuskie"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/a319a16155db4aeb.png)}
-.sis a[href*="silverdewwinery"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/e49949ccbaec663c.png)}
-.sis a[href*="daufuskiebargeservices"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/67c1b76f26ceaa65.png)}
-.sis a[href*="daufuskiecottages"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/41f8074de883f16b.png)}
+.sis a[href*="olddaufuskiecrabco"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/f5516b1913e234c1.png)}
+.sis a[href*="bloodypointlighthouse"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/6ba89ff07ea4cdce.webp)}
+.sis a[href*="daufuskiefreeportmarina"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/c28782dc15731eae.png)}
+.sis a[href*="generalstoredaufuskie"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/ad7b6c32a8da7e7a.png)}
+.sis a[href*="silverdewwinery"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/6120f1d8469fa259.png)}
+.sis a[href*="daufuskiebargeservices"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/910f37e27af3f5b1.png)}
+.sis a[href*="daufuskiecottages"]::before{background-image:url(https://paymegpt.com/objects/quick-uploads/2/6a7b9f2f4dc61db9.png)}
 .site-footer{background:var(--navy);color:#b9c1c8;padding:clamp(40px,6vw,64px) 0 28px;font-size:.96rem}
 .site-footer a{color:inherit}
 .family{display:flex;align-items:center;gap:clamp(18px,3vw,36px);flex-wrap:wrap;background:#f4efe6;color:#1b2331;border-radius:18px;padding:clamp(20px,3vw,30px) clamp(20px,3.4vw,38px)}
